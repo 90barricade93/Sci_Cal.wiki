@@ -23,20 +23,20 @@ The calculator relies on the following dependencies:
 -Python (version 3.0 or higher) 
 -Tkinter library Ensure that you have these dependencies installed before running the calculator.
 
-Features
+# Features
 Basic arithmetic operations: addition, subtraction, multiplication, and division. Trigonometric functions: sin, cos, and tan. Exponentiation: raise a number to the power of 2. Logarithm: calculate the natural logarithm (base e) of a number. Reciprocal: calculate the reciprocal (1/x) of a number. Factorial: calculate the factorial of a non-negative integer. Exponential function: calculate 10 raised to the power of x. Square root: calculate the square root of a non-negative number.
 
-GUI Layout
+# GUI Layout
 The calculator interface consists of a text entry field to display the input and result, along with buttons for various operations and functions. The buttons are arranged in a grid layout.
 
-Contributing
+# Contributing
 Contributions to this project are welcome. If you find any issues or have suggestions for improvements, feel free to open an issue or submit a pull request.
 
 Please make sure to adhere to the code of conduct when contributing to this project.
 
-Disclaimer
+# Disclaimer
 This calculator is provided as-is without any warranty. Use it at your own risk.
 
-Credits
+# Credits
 rahulmallah785671 - Original code and tutorial 
 Raymond de Vries - Modifications and additions
