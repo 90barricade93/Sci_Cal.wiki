@@ -1,17 +1,18 @@
 # Scientific Calculator
 This is a scientific calculator implemented in Python using the Tkinter library. It provides various mathematical functions and operations such as addition, subtraction, multiplication, division, trigonometric functions, exponentiation, logarithm, factorial, square root, and more.
 
-The calculator is based on the tutorial "Build Your Own Scientific Calculator with Python: A Step-by-Step Guide" by rahulmallah785671. The code has been modified and extended to create this calculator.
+The calculator is based on the ### tutorial "Build Your Own Scientific Calculator with Python: A Step-by-Step Guide" by rahulmallah785671. The code has been modified and extended to create this calculator.
 
 # License
-This project is licensed under the Creative Commons Attribution 3.0 License. You are free to:
+This project is licensed under the ## Creative Commons Attribution 3.0 License. You are free to:
 
-Share — copy and redistribute the material in any medium or format Adapt — remix, transform, and build upon the material Attribute — provide appropriate credit to the original author, indicate any changes made, and provide a link to the license Usage To use the calculator, you need to have Python installed on your system. Follow these steps to run the calculator:
+Share — copy and redistribute the material in any medium or format Adapt — remix, transform, and build upon the material Attribute — provide appropriate credit to the original author, indicate any changes made, and provide a link to the license Usage To use the calculator, you need to have Python installed on your system. 
+## Follow these steps to run the calculator:
 
-Clone or download the repository.
+### Clone or download the repository.
 Open a terminal or command prompt and navigate to the project directory.
 
-Run the following command:
+### Run the following command:
 
 python Sci_Cal.py
 
@@ -38,5 +39,5 @@ Please make sure to adhere to the code of conduct when contributing to this proj
 This calculator is provided as-is without any warranty. Use it at your own risk.
 
 # Credits
-rahulmallah785671 - Original code and tutorial 
-Raymond de Vries - Modifications and additions
+### rahulmallah785671 - Original code and tutorial 
+### Raymond de Vries - Modifications and additions
